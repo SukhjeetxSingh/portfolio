@@ -33,8 +33,8 @@ export const projects: Project[] = [
       "Reads photos, ZIPs and scanned PDFs of check-up forms with open-source vision models and exports one Excel row per form.",
     result: "Doubtful values are flagged for human review.",
     tags: ["Python", "Qwen vision", "Colab", "Excel"],
-    demo: "https://YOUR-FORMS-DEMO.streamlit.app",
-    code: `${GH}/YOUR-FORMS-DEMO-REPO`,
+    demo: "https://form-extractor-demo.streamlit.app/",
+    code: `${GH}/form-extractor-demo`,
     hue: 280,
   },
   {
