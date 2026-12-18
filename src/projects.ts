@@ -21,8 +21,8 @@ export const projects: Project[] = [
       "Consolidates six system exports into one reconciled daily report, with role-based views for each management level.",
     result: "Reporting time cut from about 4 hours to under 10 minutes.",
     tags: ["Python", "pandas", "Streamlit", "PostgreSQL"],
-    demo: "https://YOUR-MIS-DEMO.streamlit.app",
-    code: `${GH}/YOUR-MIS-DEMO-REPO`,
+    demo: "https://clinic-ops-app-demo.streamlit.app/",
+    code: `${GH}/clinic-ops-hub-demo`,
     hue: 215,
   },
   {
